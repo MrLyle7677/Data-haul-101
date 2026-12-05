@@ -1,23 +1,23 @@
 {
  "a": {
-  "lm": "Sat, 5 Dec 2026 01:18:01 GMT",
-  "max_nr": 445676402,
-  "pruef": "ed3a62ac682f9826",
-  "stand": "2026-12-05T01:18:01Z",
-  "zeilen": 7246
+  "lm": "Sat, 5 Dec 2026 02:17:52 GMT",
+  "max_nr": 446178511,
+  "pruef": "bf3b1067a4839988",
+  "stand": "2026-12-05T02:17:52Z",
+  "zeilen": 7252
  },
  "b": {
-  "lm": "Sat, 5 Dec 2026 01:18:03 GMT",
-  "max_nr": 445676798,
-  "pruef": "259feccca28eadc2",
-  "stand": "2026-12-05T01:18:03Z",
-  "zeilen": 7359
+  "lm": "Sat, 5 Dec 2026 02:17:53 GMT",
+  "max_nr": 446178627,
+  "pruef": "08d15b69207a053c",
+  "stand": "2026-12-05T02:17:53Z",
+  "zeilen": 7338
  },
  "c": {
-  "lm": "Sat, 5 Dec 2026 01:17:41 GMT",
-  "max_nr": 445673363,
-  "pruef": "31876e609b7a927f",
-  "stand": "2026-12-05T01:17:41Z",
-  "zeilen": 5018
+  "lm": "Sat, 5 Dec 2026 02:17:40 GMT",
+  "max_nr": 446177264,
+  "pruef": "4f13f71820e85e30",
+  "stand": "2026-12-05T02:17:40Z",
+  "zeilen": 4979
  }
 }
